@@ -1,4 +1,5 @@
 Welcome to the Task2-Rand-Kara-Ahmad wiki!
+
 This is the first task
 ![1](https://user-images.githubusercontent.com/75446930/224804162-e455783e-1648-4aef-9a4a-b63612d5c746.PNG)
 
